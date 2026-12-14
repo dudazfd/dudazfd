@@ -85,23 +85,4 @@ Estudo Análise e Desenvolvimento de Sistemas e trabalho com pré-vendas de infr
 
 ---
 
-### GitHub
 
-<p align="center">
-  <a href="https://github.com/dudazfd">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=dudazfd&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D0D12&title_color=8B5CF6&icon_color=8B5CF6&text_color=E5E7EB&ring_color=8B5CF6&locale=pt-br" alt="Estatísticas do GitHub">
-  </a>
-</p>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github.com/dudazfd/dudazfd/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
-</p>
-
----
-
-<p align="center">
-  Aberta a oportunidades de <b>estágio em desenvolvimento, dados e cloud</b>.<br>
-  Vamos conversar? <a href="https://www.linkedin.com/in/mariaeduardaferreirasantos">LinkedIn</a> · <a href="mailto:mariaeduardazfd@gmail.com">mariaeduardazfd@gmail.com</a>
-</p>
