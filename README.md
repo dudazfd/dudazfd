@@ -89,16 +89,15 @@ Estudo Análise e Desenvolvimento de Sistemas e trabalho com pré-vendas de infr
 
 <p align="center">
   <a href="https://github.com/dudazfd">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=dudazfd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&bg_color=0D0D12&title_color=8B5CF6&icon_color=8B5CF6&text_color=E5E7EB&ring_color=8B5CF6&locale=pt-br" alt="Estatísticas do GitHub">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dudazfd&layout=compact&langs_count=6&hide_border=true&bg_color=0D0D12&title_color=8B5CF6&text_color=E5E7EB&locale=pt-br" alt="Linguagens mais usadas">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=dudazfd&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D0D12&title_color=8B5CF6&icon_color=8B5CF6&text_color=E5E7EB&ring_color=8B5CF6&locale=pt-br" alt="Estatísticas do GitHub">
+  </a>
+</p>
   </a>
 </p>
 
-<!-- Opcional: animação da cobrinha que você já tinha. Para usar, apague as marcas de comentário.
 <p align="center">
   <img src="https://github.com/dudazfd/dudazfd/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
 </p>
--->
 
 ---
 
