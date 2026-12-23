@@ -78,13 +78,12 @@ Fora do código, treino corrida para uma meia maratona, jogo futevôlei aos sáb
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=dudazfd&bg_color=0D0D12&color=C4B5FD&line=8B5CF6&point=F1EDFF&area=true&area_color=8B5CF6&hide_border=true&radius=16" width="100%" alt="Gráfico de contribuições da Duda">
 </p>
-<!-- Quando o workflow da cobrinha rodar com sucesso (✓ verde na aba Actions), dá para trocar o gráfico acima por:
+Quando o workflow da cobrinha rodar com sucesso (✓ verde na aba Actions), dá para trocar o gráfico acima por:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dudazfd/dudazfd/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dudazfd/dudazfd/output/snake-light.svg">
   <img src="https://raw.githubusercontent.com/dudazfd/dudazfd/output/snake-dark.svg" alt="Cobrinha roxa comendo o gráfico de contribuições">
 </picture>
--->
 
 <details>
 <summary><b>English version</b></summary>
