@@ -1,19 +1,16 @@
 <!--
   README de perfil · dudazfd/dudazfd
   As imagens animadas ficam na pasta assets/ deste repositório.
-  Falta substituir apenas:
-    SEU_PORTFOLIO_URL → endereço do portfólio publicado (aparece 4 vezes)
-    LINK_CREDLY_*     → link público de cada selo (Credly ou página do emissor)
 -->
 
 <p align="center">
-  <a href="SEU_PORTFOLIO_URL">
+  <a href="https://dudazfd.github.io">
     <img src="assets/banner.svg" width="100%" alt="Oi, eu sou a Duda. Desenvolvedora full stack: mobile, dados, infra e cloud. Avatar da Duda acenando ao lado do robô Bit.">
   </a>
 </p>
 
 <p align="center">
-  <a href="SEU_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfólio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://dudazfd.github.io"><img src="https://img.shields.io/badge/Portfólio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/mariaeduardaferreirasantos"><img src="https://img.shields.io/badge/LinkedIn-0D0D12?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M0QjVGRCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA3IDIuMDcgMCAxIDEgMC00LjEzIDIuMDcgMi4wNyAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn"></a>
   <a href="mailto:mariaeduardazfd@gmail.com"><img src="https://img.shields.io/badge/E--mail-0D0D12?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="E-mail"></a>
   <a href="assets/curriculo-maria-eduarda.pdf"><img src="https://img.shields.io/badge/Currículo-0D0D12?style=for-the-badge&logo=readdotcv&logoColor=C4B5FD" alt="Currículo em PDF"></a>
@@ -44,7 +41,7 @@ Fora do código, treino corrida para uma meia maratona, jogo futevôlei aos sáb
 </p>
 <p align="center">
   <a href="https://github.com/beandy-dev/sherlock-clearit-copilot"><img src="assets/card-clearit.svg" width="49%" alt="ClearIT Copilot: IA consultiva para suporte N1 com 14 regras de LGPD, Squad Sherlock no Pulse Mais"></a>
-  <a href="SEU_PORTFOLIO_URL"><img src="assets/card-portfolio.svg" width="49%" alt="Conheça o portfólio completo"></a>
+  <a href="https://dudazfd.github.io"><img src="assets/card-portfolio.svg" width="49%" alt="Conheça o portfólio completo"></a>
 </p>
 
 <sub>Também construí o **RetroPixel Games DW** (Data Warehouse Bronze → Silver → Gold em Star Schema) e o **Vida Fácil** (app web em Java para lembrar remédios e água de pessoas idosas). As telas nos cards são ilustrações dos projetos.</sub>
@@ -57,13 +54,32 @@ Fora do código, treino corrida para uma meia maratona, jogo futevôlei aos sáb
 
 ### Certificações
 
-<p align="center">
-  <a href="LINK_CREDLY_VSP"><img src="assets/cert-vsp.svg" width="150" alt="Veeam Sales Professional, VSP 2026"></a>
-  <a href="LINK_CREDLY_VMTS"><img src="assets/cert-vmts.svg" width="150" alt="Veeam Technical Specialist, VMTS"></a>
-  <a href="LINK_CREDLY_FUNDAMENTALS"><img src="assets/cert-fundamentals.svg" width="150" alt="Veeam Fundamentals"></a>
-  <a href="LINK_CREDLY_SAAS"><img src="assets/cert-saas.svg" width="150" alt="Veeam SaaS Cloud Protection"></a>
-  <a href="LINK_CREDLY_PYTHON"><img src="assets/cert-python.svg" width="150" alt="Certificação em Python"></a>
+**14 credenciais em 2026.** Clique nas badges de Technical Specialist para ver o certificado.
+
+<p align="center"><sub><b>VEEAM TECHNICAL SPECIALIST</b></sub><br>
+  <a href="assets/certificado-vmts-cyber.pdf"><img src="assets/cert-vmts-cyber.webp" height="78" alt="Veeam Technical Specialist: Cybersecurity & DR, 2026"></a>
+  <a href="assets/certificado-vmts-kubernetes.pdf"><img src="assets/cert-vmts-kubernetes.webp" height="78" alt="Veeam Technical Specialist: Kubernetes Data Protection, 2026"></a>
+  <a href="assets/certificado-vmts-cloud.pdf"><img src="assets/cert-vmts-cloud.webp" height="78" alt="Veeam Technical Specialist: Public Cloud, 2026"></a>
+  <a href="assets/certificado-vmts-saas.pdf"><img src="assets/cert-vmts-saas.webp" height="78" alt="Veeam Technical Specialist: SaaS Protection, 2026"></a>
 </p>
+
+<p align="center"><sub><b>VEEAM SALES PROFESSIONAL (VSP)</b></sub><br>
+  <img src="assets/cert-vsp-cyber.webp" height="78" alt="Veeam VSP: Cyber Resilience & Recovery, 2026">
+  <img src="assets/cert-vsp-onprem.webp" height="78" alt="Veeam VSP: On Prem & Cloud, 2026">
+  <img src="assets/cert-vsp-saas.webp" height="78" alt="Veeam VSP: SaaS Cloud Protection, 2026">
+  <img src="assets/cert-vsp-kubernetes.webp" height="78" alt="Veeam VSP: Modern Apps & Kubernetes, 2026">
+  <img src="assets/cert-vsp-provider.webp" height="78" alt="Veeam VSP: Provider Delivery, 2026">
+</p>
+
+<p align="center"><sub><b>AI SECURITY &amp; GOVERNANCE</b></sub><br>
+  <img src="assets/cert-ai-genai.webp" height="88" alt="AI Security & Governance: Intro AI & GenAI">
+  <img src="assets/cert-ai-governance.webp" height="88" alt="AI Security & Governance: Intro to AI Governance">
+  <img src="assets/cert-ai-discovery.webp" height="88" alt="AI Security & Governance: AI Model Discovery">
+  <img src="assets/cert-ai-risk.webp" height="88" alt="AI Security & Governance: AI Risk Assessment">
+  <img src="assets/cert-ai-compliance.webp" height="88" alt="AI Security & Governance: AI Regulatory Compliance">
+</p>
+
+<p align="center"><sub>Também: Veeam Fundamentals e certificação em Python.</sub></p>
 
 ### Jornada & Comunidade
 
