@@ -1,4 +1,4 @@
-name: Cobrinha das contribuições
+name: Cobrinha e atividade
 
 on:
   schedule:
@@ -15,6 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Baixar o repositório (para usar scripts/stats.py)
+        uses: actions/checkout@v4
+
+      - name: Gerar o card de atividade (barras por mês)
+        run: python3 scripts/stats.py ${{ github.repository_owner }} dist/stats.svg
+
       - name: Gerar a cobrinha nas cores do portfólio
         uses: Platane/snk@v3
         with:
