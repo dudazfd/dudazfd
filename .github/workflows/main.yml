@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Gerar o card de atividade (barras por mês)
-        run: python3 scripts/stats.py ${{ github.repository_owner }} dist/stats.svg
+        run: python3 stats.py ${{ github.repository_owner }} dist/stats.svg
 
       - name: Gerar a cobrinha nas cores do portfólio
         uses: Platane/snk@v3
