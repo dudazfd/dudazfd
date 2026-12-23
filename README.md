@@ -16,7 +16,7 @@
   <a href="SEU_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfólio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/mariaeduardaferreirasantos"><img src="https://img.shields.io/badge/LinkedIn-0D0D12?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M0QjVGRCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA3IDIuMDcgMCAxIDEgMC00LjEzIDIuMDcgMi4wNyAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn"></a>
   <a href="mailto:mariaeduardazfd@gmail.com"><img src="https://img.shields.io/badge/E--mail-0D0D12?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="E-mail"></a>
-  <a href="SEU_PORTFOLIO_URL/assets/curriculo-maria-eduarda.pdf"><img src="https://img.shields.io/badge/Currículo-0D0D12?style=for-the-badge&logo=readdotcv&logoColor=C4B5FD" alt="Currículo em PDF"></a>
+  <a href="assets/curriculo-maria-eduarda.pdf"><img src="https://img.shields.io/badge/Currículo-0D0D12?style=for-the-badge&logo=readdotcv&logoColor=C4B5FD" alt="Currículo em PDF"></a>
 </p>
 
 ### Prazer, Duda.
