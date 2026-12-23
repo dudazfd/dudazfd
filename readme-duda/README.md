@@ -1,0 +1,107 @@
+<!--
+  README de perfil · dudazfd/dudazfd
+  As imagens animadas ficam na pasta assets/ deste repositório.
+  Falta substituir apenas:
+    SEU_PORTFOLIO_URL → endereço do portfólio publicado (aparece 4 vezes)
+    LINK_CREDLY_*     → link público de cada selo (Credly ou página do emissor)
+-->
+
+<p align="center">
+  <a href="SEU_PORTFOLIO_URL">
+    <img src="assets/banner.svg" width="100%" alt="Oi, eu sou a Duda. Desenvolvedora full stack: mobile, dados, infra e cloud. Avatar da Duda acenando ao lado do robô Bit.">
+  </a>
+</p>
+
+<p align="center">
+  <a href="SEU_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfólio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/mariaeduardaferreirasantos"><img src="https://img.shields.io/badge/LinkedIn-0D0D12?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M0QjVGRCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA3IDIuMDcgMCAxIDEgMC00LjEzIDIuMDcgMi4wNyAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="mailto:mariaeduardazfd@gmail.com"><img src="https://img.shields.io/badge/E--mail-0D0D12?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="E-mail"></a>
+  <a href="SEU_PORTFOLIO_URL/assets/curriculo-maria-eduarda.pdf"><img src="https://img.shields.io/badge/Currículo-0D0D12?style=for-the-badge&logo=readdotcv&logoColor=C4B5FD" alt="Currículo em PDF"></a>
+</p>
+
+### Prazer, Duda.
+
+Sou **desenvolvedora full stack** e trabalho com pré-vendas de infraestrutura. No dia a dia dimensiono backup, hiperconvergência e servidores; nos projetos, construo do banco de dados à interface: APIs, apps, pipelines e assistentes com IA. Comecei pela técnica em Administração, então gosto de entender não só **como** uma solução funciona, mas **por que** ela faz sentido para quem vai usar.
+
+Fora do código, treino corrida para uma meia maratona, jogo futevôlei aos sábados e estou sempre no meio de algum livro.
+
+### Agora
+
+- **Trabalhando** · Pre-Sales Infra Intern na **CLM TECH**: propostas de datacenter, BoMs da Veeam, tickets no Zoho Desk e ponte técnica com Veeam, Nutanix e Dell
+- **Estudando** · engenharia e agentes de IA (RAG)
+- **Lendo** · *Engenharia de IA*, de Chip Huyen
+- **Próximo passo** · ADS na FMU até jul/2027, depois pós em Cibersegurança
+
+### Projetos
+
+<p align="center">
+  <a href="https://github.com/dudazfd/ruta"><img src="assets/card-ruta.svg" width="49%" alt="Ruta: app de mobilidade urbana em Flutter com preço fechado e 0% de comissão para motoristas"></a>
+  <a href="https://github.com/dudazfd/api-cotacoes-infra"><img src="assets/card-api.svg" width="49%" alt="API de Cotações de Infraestrutura em Java e Spring Boot que recusa desconto abaixo do custo"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/dudazfd/backup-sizing-calculator"><img src="assets/card-backup.svg" width="49%" alt="Backup Sizing Calculator em Python: retenção GFS, crescimento e regra 3-2-1"></a>
+  <a href="https://github.com/dudazfd/assistente-ti-rag"><img src="assets/card-rag.svg" width="49%" alt="Assistente de TI com RAG: 96% de acerto no top 3 contra 67% do TF-IDF"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/beandy-dev/sherlock-clearit-copilot"><img src="assets/card-clearit.svg" width="49%" alt="ClearIT Copilot: IA consultiva para suporte N1 com 14 regras de LGPD, Squad Sherlock no Pulse Mais"></a>
+  <a href="SEU_PORTFOLIO_URL"><img src="assets/card-portfolio.svg" width="49%" alt="Conheça o portfólio completo"></a>
+</p>
+
+<sub>Também construí o **RetroPixel Games DW** (Data Warehouse Bronze → Silver → Gold em Star Schema) e o **Vida Fácil** (app web em Java para lembrar remédios e água de pessoas idosas). As telas nos cards são ilustrações dos projetos.</sub>
+
+### Stack
+
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Java, Python, Dart, Flutter, JavaScript, HTML5, CSS3, Spring Boot, Node.js, SQL, MySQL, Pandas, Scikit-Learn, Power BI, Streamlit, Veeam, Nutanix, Docker, Linux, Windows, n8n, Git, GitHub e Figma">
+</p>
+
+### Certificações
+
+<p align="center">
+  <a href="LINK_CREDLY_VSP"><img src="assets/cert-vsp.svg" width="150" alt="Veeam Sales Professional, VSP 2026"></a>
+  <a href="LINK_CREDLY_VMTS"><img src="assets/cert-vmts.svg" width="150" alt="Veeam Technical Specialist, VMTS"></a>
+  <a href="LINK_CREDLY_FUNDAMENTALS"><img src="assets/cert-fundamentals.svg" width="150" alt="Veeam Fundamentals"></a>
+  <a href="LINK_CREDLY_SAAS"><img src="assets/cert-saas.svg" width="150" alt="Veeam SaaS Cloud Protection"></a>
+  <a href="LINK_CREDLY_PYTHON"><img src="assets/cert-python.svg" width="150" alt="Certificação em Python"></a>
+</p>
+
+### Jornada & Comunidade
+
+- **CLM TECH** · Estágio em Pré-Vendas de Infraestrutura (out/2026 → hoje)
+- **Programa Pulse Mais** · aluna formada e voluntária; foi lá que construí o ClearIT Copilot com o Squad Sherlock
+- **Impulso IA** (Papo Futuro · Gama House) · agentes de IA e automação de workflows com n8n
+- **Ford &lt;Enter&gt;** (SENAI Ipiranga) · lógica de programação, POO, Python, Java e Power BI
+- **FMU** · Análise e Desenvolvimento de Sistemas (até jul/2027) · **ETEC** · Técnica em Administração
+
+### Contribuições
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dudazfd&bg_color=0D0D12&color=C4B5FD&line=8B5CF6&point=F1EDFF&area=true&area_color=8B5CF6&hide_border=true&radius=16" width="100%" alt="Gráfico de contribuições da Duda">
+</p>
+<!-- Quando o workflow da cobrinha rodar com sucesso (✓ verde na aba Actions), dá para trocar o gráfico acima por:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dudazfd/dudazfd/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dudazfd/dudazfd/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/dudazfd/dudazfd/output/snake-dark.svg" alt="Cobrinha roxa comendo o gráfico de contribuições">
+</picture>
+-->
+
+<details>
+<summary><b>English version</b></summary>
+<br>
+
+**Hi, I'm Duda, a full stack developer.** I study Systems Analysis and Development at FMU (graduating Jul 2027) and work as an **Infrastructure Pre-Sales Intern at CLM TECH**, sizing Veeam, Nutanix, Lenovo and Dell solutions. In my projects I build from the database to the interface: APIs, apps, data pipelines and AI assistants, always thinking about how software runs, scales and recovers in production.
+
+- **Ruta**: Flutter urban mobility app with a fixed price before confirming and 0% commission for drivers
+- **Infrastructure Quote API**: Java/Spring Boot REST API that rejects discounts below cost
+- **Backup Sizing Calculator**: Python tool for GFS retention, data growth and the 3-2-1 rule
+- **IT Assistant with RAG**: semantic search that cites sources, 96% top-3 accuracy vs. 67% for TF-IDF
+- **ClearIT Copilot**: AI advisory tool for L1 support with 14 LGPD masking rules (Squad Sherlock, Pulse Mais)
+
+Right now I'm studying AI engineering and agents (RAG), reading *AI Engineering* by Chip Huyen. Next step: a postgrad in Cybersecurity. Off the keyboard: half-marathon training, footvolley on Saturdays and books.
+
+</details>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Valeu pela visita! Duda e o robô Bit acenando tchau.">
+</p>
